@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} - My Flask Blog{% endblock %}
+
+{% block content %}
+    <a href="{{ url_for('index') }}" class="back-link">← Back to Blog</a>
+    
+    <article class="blog-post">
+        <h2>{{ post.title }}</h2>
+        <h3>{{ post.subtitle }}</h3>
+        <div class="meta">
+            By {{ post.author }} on {{ post.date }}
+        </div>
+        <div class="content">{{ post.content }}</div>
+    </article>
+{% endblock %}
